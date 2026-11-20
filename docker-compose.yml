@@ -1,0 +1,34 @@
+services:
+  # CPU:         docker compose up app
+  # NVIDIA GPU:  docker compose up app-gpu
+  app:
+    build: .
+    ports: ["8000:8000"]
+    volumes:
+      - agentic_data:/app/data
+      - agentic_models:/app/models
+    env_file:
+      - path: .env
+        required: false
+  app-gpu:
+    build:
+      context: .
+      dockerfile: Dockerfile.cuda
+    ports: ["8000:8000"]
+    volumes:
+      - agentic_data:/app/data
+      - agentic_models:/app/models
+    env_file:
+      - path: .env
+        required: false
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  agentic_data:
+  agentic_models:

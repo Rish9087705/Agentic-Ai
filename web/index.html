@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Agentic AI</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      (function () {
+        var t = null, font = "m", motion = "full";
+        try {
+          var s = JSON.parse(localStorage.getItem("agentic-settings") || "{}");
+          t = s.theme || localStorage.getItem("agentic-theme");
+          font = s.fontSize || "m";
+          if (s.reduceMotion) motion = "reduce";
+        } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) motion = "reduce";
+        var root = document.documentElement;
+        root.setAttribute("data-theme", t);
+        root.setAttribute("data-font", font);
+        root.setAttribute("data-motion", motion);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

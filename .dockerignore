@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.env
+data/
+downloads/
+models/weights/
+web/node_modules/
+web/dist/
+dist/
+build/
+*.spec
+testfile.pdf
+*.tar.gz

@@ -1,0 +1,38 @@
+# Base requirements. llama-cpp-python is installed by `python install.py`,
+# which picks the right CUDA / Metal / ROCm / CPU build for this machine.
+numpy>=1.24
+python-dotenv>=1.0
+psutil>=5.9
+huggingface_hub>=0.23
+
+# embeddings + vector search
+fastembed>=0.4
+faiss-cpu>=1.8
+
+# document loaders
+pymupdf>=1.24
+pypdf>=4.0
+python-docx>=1.1
+
+# more document formats + OCR (bundled ONNX models; Tesseract is used instead when installed)
+python-pptx>=1.0
+openpyxl>=3.1
+rapidocr-onnxruntime>=1.3
+pillow>=10.0
+
+# web UI (FastAPI serves the built React app from web/dist)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+sse-starlette>=2.0
+
+# audio / video
+yt-dlp>=2024.8.6
+faster-whisper>=1.1
+av>=11,<17          # PyAV 17+ removed an argument faster-whisper still uses
+pyttsx3>=2.90
+piper-tts>=1.3           # neural offline TTS (voice downloaded on first use)
+pywin32>=306; sys_platform == "win32"
+
+# dev
+pytest>=8.0

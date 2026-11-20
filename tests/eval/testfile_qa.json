@@ -1,0 +1,28 @@
+{
+  "source": "testfile.pdf",
+  "description": "Question set over the bundled retail-banking PDF. `expect` lists keywords (any case) that a correct answer and its retrieved context should contain.",
+  "questions": [
+    {"q": "What does FCNR stand for?", "expect": ["foreign currency", "non-resident"]},
+    {"q": "Who can open an FCNR(B) deposit?", "expect": ["non-resident"]},
+    {"q": "What factors drive the growth of retail lending in India?", "expect": ["demograph", "technolog"]},
+    {"q": "What is the maximum number of persons allowed on a joint account?", "expect": ["four"]},
+    {"q": "What are the risks of electronic banking?", "expect": ["fraud", "unauthori"]},
+    {"q": "What is retail banking?", "expect": ["individual", "consumer"]},
+    {"q": "Which security measures do banks use to protect customer data online?", "expect": ["firewall", "encrypt"]},
+    {"q": "What is the key control technique against money laundering?", "expect": ["know", "customer"]},
+    {"q": "What types of deposit accounts are mentioned?", "expect": ["savings", "current"]},
+    {"q": "What is bancassurance?", "expect": ["insurance"]},
+    {"q": "In which year was the Reserve Bank of India created?", "expect": ["1935"]},
+    {"q": "In which year did the State Bank of India take over the Imperial Bank of India?", "expect": ["1955"]},
+    {"q": "How many Indian banks existed by 1913?", "expect": ["41"]},
+    {"q": "What is the typical duration of retail loans?", "expect": ["five", "seven"]},
+    {"q": "For how many years are housing loans typically granted?", "expect": ["15"]},
+    {"q": "What share of total outstanding advances did the retail portfolio make up in March 2004?", "expect": ["21.5"]},
+    {"q": "At what annual rate is the retail banking sector expected to grow?", "expect": ["30"]},
+    {"q": "Which reforms removed the operational constraints that hindered the growth of banking in India?", "expect": ["1995"]},
+    {"q": "Where did banking originate in its simple form?", "expect": ["temple"]},
+    {"q": "Through what channels is much of retail banking streamlined today?", "expect": ["automated teller", "online"]},
+    {"q": "Which movement gave a fillip to Indian joint stock banking?", "expect": ["swadeshi"]},
+    {"q": "What was the upper limit of retail loan values according to the Report on Trend and Progress of India 2003-04?", "expect": ["lakh"]}
+  ]
+}

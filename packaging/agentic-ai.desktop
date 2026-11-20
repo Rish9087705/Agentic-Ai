@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Agentic AI
+Comment=Summarize documents and videos, chat with them offline
+Exec=/opt/agentic-ai/agentic-ai app
+Icon=agentic-ai
+Terminal=false
+Categories=Office;Utility;
+Keywords=summary;pdf;rag;llm;ai;
+StartupNotify=false
